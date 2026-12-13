@@ -2,7 +2,7 @@
 % Build:  make   (or: tectonic -X compile Bhaskar_Dutt_CV.tex)
 % XeTeX engine; fonts are Source Sans Pro and Source Code Pro, which tectonic fetches on the first run.
 \documentclass[10pt,a4paper]{article}
-\usepackage[a4paper,left=1.75cm,right=1.75cm,top=1.4cm,bottom=1.3cm]{geometry}
+\usepackage[a4paper,left=1.75cm,right=1.75cm,top=1.05cm,bottom=0.95cm]{geometry}
 \usepackage{fontspec}
 \usepackage[default]{sourcesanspro}
 \usepackage{sourcecodepro}
@@ -22,7 +22,7 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\linespread{1.06}
+\linespread{1.0}
 \setlist[itemize]{leftmargin=1.1em,itemsep=1.5pt,topsep=2pt,parsep=0pt,label={\color{accent}\textbullet}}
 \hypersetup{pdftitle={Bhaskar Dutt - Curriculum Vitae},pdfauthor={Bhaskar Dutt}}
 % Never split place names across lines
@@ -31,7 +31,7 @@
 % Section heading: small copper capitals with a hairline under them
 \titleformat{\section}{\normalfont\footnotesize\bfseries\color{accent}}{}{0pt}
   {\addfontfeatures{LetterSpace=5.0}\MakeUppercase}[{\vspace{-5pt}\color{hair}\rule{\linewidth}{0.5pt}}]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 
 % Helpers
 \newcommand{\when}[1]{\leavevmode{\footnotesize\ttfamily\color{muted}#1}}
@@ -43,7 +43,7 @@
 \newcommand{\row}[2]{%
   \begin{tabularx}{\linewidth}{@{}p{2.65cm}@{\hspace{0.35cm}}X@{}}
   #1 & #2
-  \end{tabularx}\par\vspace{3.7pt}}
+  \end{tabularx}\par\vspace{2.6pt}}
 
 \begin{document}
 
@@ -79,6 +79,20 @@ weave is also their touch-sensing layout, even as they bend and fold.\par
 Thesis: \textit{Metal Infused FDM Clay 3D Printing: Fabricating Electrically Functional Ceramics with Embedded Copper Structures}.}
 \row{\when{2016 – 2020}}{\textbf{BTech in Electrical \& Electronics Engineering}, Guru Gobind Singh Indraprastha University, India}
 
+% ---------- PhD courses ----------
+\section{PhD Courses}
+\newcommand{\crs}[4]{\row{\when{#1}}{\textbf{#2}, {\small #3 {\color{muted}\mbox{\textperiodcentered{} #4}}}}}
+\crs{Dec 2026}{Academic Writing Level 1}{Graduate School of Health and Medical Sciences, University of Copenhagen}{2.4 ECTS, ongoing}
+\crs{Nov 2026}{Conducting a Literature Review}{CBS PhD School, Copenhagen Business School}{2 ECTS}
+\crs{May – Aug 2026}{Experiments in Research-Through-Design: Making, Framing, Learning}{Royal Danish Academy}{3 ECTS}
+\crs{Apr – May 2026}{Introduction to Teaching and Learning in Architecture and Design}{Royal Danish Academy}{3 ECTS}
+\crs{Apr – May 2026}{NeuroGen Computing: Exploring Gender and Neurodiversity in Computer Science}{PhD School of SCIENCE, University of Copenhagen}{2.5 ECTS}
+\crs{Jun 2025}{UBISS 2025 (International UBI Summer School)}{Workshop D: Digital Fabrication of Pneumatic Morphing Matter, University of Oulu, Finland}{5 ECTS}
+\crs{Apr – May 2025}{Introduction to University Pedagogy}{PhD School of SCIENCE, University of Copenhagen}{3 ECTS}
+\crs{Feb 2025}{Responsible Conduct of Research 1: An Introduction}{Graduate School of Health and Medical Sciences, University of Copenhagen}{1.5 ECTS}
+\crs{May 2023}{Post-CHI Summer School on Extended Reality (XR)}{University of Copenhagen}{3 ECTS}
+{\small\color{muted}23 ECTS completed.}\par
+
 % ---------- Research visit ----------
 \section{Research Visits}
 \row{\when{Jul – Oct 2026}}{\textbf{Visiting PhD student}, \lnk{https://hci.cs.uni-saarland.de/}{Human--Computer Interaction Lab}, Saarland University, Saarbrücken, Germany\newline
@@ -103,7 +117,6 @@ In \textit{Proceedings of the Nineteenth International Conference on Tangible, E
 In \textit{Companion Publication of the 2024 ACM Designing Interactive Systems Conference}, Copenhagen, Denmark. 204--208. \doi{10.1145/3656156.3663696}}
 
 % ---------- Awards ----------
-\pagebreak
 \section{Awards and Funding}
 \row{\when{2026}}{\textbf{Doctoral Symposium scholarship} (USD 1,000), ACM UIST 2026, Detroit}
 \row{\when{2024}}{\textbf{PhD Community Award}, Department of Computer Science (DIKU), University of Copenhagen\newline
@@ -139,9 +152,6 @@ CHI Day and the pre-CHI demo day (2024), and Culture Night (2023).}
 
 % ---------- Training ----------
 \section{Research Training}
-\row{\when{2026}}{PhD courses: \textit{Conducting a Literature Review}, Copenhagen Business School \textperiodcentered{}
-\textit{Experiments in Research-Through-Design: Framing, Making, Learning}, Royal Danish Academy}
-\row{\when{2025}}{13th International UBI Summer School (UBISS 2025), University of Oulu, Finland}
 \row{\when{2024}}{Digital Fabrication Summer School at ACM SCF 2024, Copenhagen, Denmark}
 
 % ---------- Employment ----------
