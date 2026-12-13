@@ -1,0 +1,157 @@
+% Bhaskar Dutt — Curriculum Vitae
+% Build:  make   (or: tectonic -X compile Bhaskar_Dutt_CV.tex)
+% XeTeX engine; fonts are Source Sans Pro and Source Code Pro, which tectonic fetches on the first run.
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,left=1.75cm,right=1.75cm,top=1.4cm,bottom=1.3cm]{geometry}
+\usepackage{fontspec}
+\usepackage[default]{sourcesanspro}
+\usepackage{sourcecodepro}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% Colours: ink on porcelain white, one copper accent
+\definecolor{ink}{HTML}{1E1E1C}
+\definecolor{muted}{HTML}{6A6A64}
+\definecolor{accent}{HTML}{A4552B}
+\definecolor{hair}{HTML}{D9C9BC}
+\color{ink}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.06}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1.5pt,topsep=2pt,parsep=0pt,label={\color{accent}\textbullet}}
+\hypersetup{pdftitle={Bhaskar Dutt - Curriculum Vitae},pdfauthor={Bhaskar Dutt}}
+% Never split place names across lines
+\hyphenation{Germany Denmark Copenhagen Saarbrücken Bordeaux Hamburg Aarhus Pittsburgh}
+
+% Section heading: small copper capitals with a hairline under them
+\titleformat{\section}{\normalfont\footnotesize\bfseries\color{accent}}{}{0pt}
+  {\addfontfeatures{LetterSpace=5.0}\MakeUppercase}[{\vspace{-5pt}\color{hair}\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Helpers
+\newcommand{\when}[1]{\leavevmode{\footnotesize\ttfamily\color{muted}#1}}
+\newcommand{\tag}[1]{\leavevmode{\footnotesize\ttfamily\color{accent}#1}}
+\newcommand{\me}{\textbf{Bhaskar Dutt}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{{\footnotesize\ttfamily\color{accent}doi:#1}}}
+\newcommand{\lnk}[2]{\href{#1}{\color{accent}#2}}
+% One row: label in the left gutter, content on the right
+\newcommand{\row}[2]{%
+  \begin{tabularx}{\linewidth}{@{}p{2.65cm}@{\hspace{0.35cm}}X@{}}
+  #1 & #2
+  \end{tabularx}\par\vspace{3.7pt}}
+
+\begin{document}
+
+% ---------- Header ----------
+{\fontsize{27}{30}\selectfont\bfseries Bhaskar Dutt}\par\vspace{5pt}
+{\large\color{muted}PhD Fellow, Human-Centred Computing \textperiodcentered{} University of Copenhagen}\hfill{\footnotesize\color{muted}Curriculum Vitae \textperiodcentered{} December 2026}\par\vspace{7pt}
+{\small
+\href{mailto:bd@di.ku.dk}{bd@di.ku.dk}\hspace{0.5em}{\color{accent}/}\hspace{0.5em}
+\href{https://www.bhaskar-dutt.com}{bhaskar-dutt.com}\hspace{0.5em}{\color{accent}/}\hspace{0.5em}
+\href{https://scholar.google.com/citations?user=TYxeYSoAAAAJ&hl=en}{Google Scholar}\hspace{0.5em}{\color{accent}/}\hspace{0.5em}
+\href{https://github.com/bhaskarsdose}{GitHub: bhaskarsdose}\hspace{0.5em}{\color{accent}/}\hspace{0.5em}
+\href{https://www.linkedin.com/in/bhaskarsdose}{LinkedIn: bhaskarsdose}}\par
+\vspace{6pt}{\color{accent}\rule{\linewidth}{1.1pt}}\par\vspace{7pt}
+
+I am an applied HCI researcher making everyday objects interactive from the material up. Today we make
+things interactive by adding electronics onto them, with the object serving only as a housing. In my work,
+the same material that gives an object its strength, heat tolerance, and shape also senses touch and
+delivers power. I pursue this across three materials: 3D-printed plastic whose geometry itself encodes
+sensor values; porcelain fired with copper structures inside it, so that one ceramic object can be vessel,
+heater, sensor, and circuit at once; and soft woven strips that sense touch even as they bend and fold.\par
+\vspace{3pt}
+{\small\color{muted}Research interests:} {\small Digital Fabrication \textperiodcentered{} Embedded Sensing \textperiodcentered{} Interactive Materials}
+
+% ---------- Education ----------
+\section{Education}
+\row{\when{2025 – 2027}}{\textbf{PhD in Computer Science}, University of Copenhagen (DIKU), Human-Centred Computing Section, Denmark\newline
+Advisor: \lnk{http://danielashbrook.com/}{Daniel Ashbrook}. Thesis topic: making everyday objects interactive from the material up.
+Second part of the integrated MSc + PhD programme, which I joined in October 2022.}
+\row{\when{2022 – 2025}}{\textbf{MSc in Computer Science}, University of Copenhagen (DIKU), Denmark\newline
+Advisors: \lnk{https://valkyriesavage.com/}{Valkyrie Savage} and Daniel Ashbrook.
+Thesis: \textit{Metal Infused FDM Clay 3D Printing: Fabricating Electrically Functional Ceramics with Embedded Copper Structures}.}
+\row{\when{2016 – 2020}}{\textbf{BTech in Electrical \& Electronics Engineering}, Guru Gobind Singh Indraprastha University, India}
+
+% ---------- Research visit ----------
+\section{Research Visits}
+\row{\when{Jul – Oct 2026}}{\textbf{Visiting PhD student}, \lnk{https://hci.cs.uni-saarland.de/}{Human--Computer Interaction Lab}, Saarland University, Saarbrücken, Germany\newline
+Hosted by Jürgen Steimle. Touch sensing for soft, deformable objects.}
+\row{\when{Nov 2026}}{\textbf{Lab visit}, \lnk{https://www.axlab.cs.uchicago.edu/}{AxLab} (Ken Nakagaki), University of Chicago, USA}
+
+% ---------- Publications ----------
+\section{Publications}
+\row{\tag{UIST '26}\newline\when{Doctoral Symp.}}{\me. 2026. \textbf{From Plastic to Porcelain and Beyond: Making Everyday Objects Interactive from the Material Up.}
+In \textit{Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology}, Detroit, MI, USA. \doi{10.1145/3830397.3841704}}
+\row{\tag{UIST '25}}{Valkyrie Savage, Harrison Goldstein, Nóra Püsök, Jia Yi Ren, \me, Chandrakana Nandi, and Lora Oehlberg. 2025.
+\textbf{FEDT: Supporting Experiment Design and Execution in HCI Fabrication Research.}
+In \textit{Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology}, Busan, Republic of Korea. \doi{10.1145/3746059.3747739}}
+\row{\tag{TEI '25}}{\me, Yixuan Chen, Daniel Ashbrook, and Valkyrie Savage. 2025.
+\textbf{Impedius: A Signal-Space Multiplexing Technique Using Individual Elements of Impedance for Chained Passive Sensors.}
+In \textit{Proceedings of the Nineteenth International Conference on Tangible, Embedded, and Embodied Interaction}, Bordeaux, France. Article 8, 1--11. \doi{10.1145/3689050.3704949}}
+\row{\tag{DIS '24}\newline\when{Companion}}{\me, Kyzyl Monteiro, Ayush Misra, Yatharth Taneja, and Aman Parnami. 2024.
+\textbf{Kawach: Reducing Smartphone Distractions by Leveraging Tangible Skins to Disguise Smartphones as Everyday Objects.}
+In \textit{Companion Publication of the 2024 ACM Designing Interactive Systems Conference}, Copenhagen, Denmark. 204--208. \doi{10.1145/3656156.3663696}}
+\row{\tag{MSc thesis}}{\me. 2025. \textbf{Metal Infused FDM Clay 3D Printing: Fabricating Electrically Functional Ceramics with Embedded Copper Structures.}
+MSc thesis, University of Copenhagen. \doi{10.5281/zenodo.21270339}}
+\row{\tag{Coming soon}}{Full paper under review at ACM CHI 2027. Title and details will follow once the decision is confirmed.}
+
+% ---------- Awards ----------
+\pagebreak
+\section{Awards and Funding}
+\row{\when{2026}}{\textbf{Doctoral Symposium scholarship} (USD 1,000), ACM UIST 2026, Detroit}
+\row{\when{2024}}{\textbf{PhD Community Award}, Department of Computer Science (DIKU), University of Copenhagen\newline
+For work that improved conditions for students on the integrated MSc + PhD programme.}
+\row{\when{2019}}{\textbf{1st place, Delhi Police Hackathon}, as team lead; a Wi-Fi-based voice communication system for police units}
+\row{\when{2018 – 2019}}{\textbf{National finalist and Merit Certificate, e-Yantra Robotics Competition}, IIT Bombay\newline
+Team lead of the only finalist team from our college, out of 30,000 participants nationwide.}
+
+% ---------- Talks ----------
+\section{Talks}
+\row{\when{Nov 2026}}{Lightning talk, HCI Day, Aarhus University, Denmark}
+\row{\when{Nov 2026}}{Talk, Interactive Structures Lab (Alexandra Ion), HCII, Carnegie Mellon University, Pittsburgh, USA}
+\row{\when{Nov 2026}}{\textit{From Plastic to Porcelain and Beyond}, Doctoral Symposium, ACM UIST 2026, Detroit, USA}
+\row{\when{Mar 2025}}{\textit{Impedius}, paper talk, ACM TEI 2025, Bordeaux, France}
+\row{\when{Jul 2024}}{\textit{Kawach}, ACM DIS 2024, Copenhagen, Denmark}
+
+% ---------- Teaching ----------
+\section{Teaching}
+\row{\when{Sep – Dec 2023}}{\textbf{Teaching Assistant}, KommIT course, University of Copenhagen\newline
+Taught JavaScript, HTML, and CSS in TA sessions across the semester.}
+
+% ---------- Service ----------
+\section{Academic Service}
+\row{\when{Reviewer}}{ACM CHI 2027 (Papers) \textperiodcentered{} CHI 2026 (Posters) \textperiodcentered{} UIST 2026 \textperiodcentered{} DIS 2026 \textperiodcentered{} IMWUT 2026\newline TEI 2026 and 2027 \textperiodcentered{} IndiaHCI 2026}
+\row{\when{2024}}{\textbf{\color{accent}Student Volunteer Chair}, \textbf{ACM SCF 2024} (Symposium on Computational Fabrication), Aarhus, Denmark\newline
+Co-chaired the student volunteer programme with Carlos Tejada.}
+\row{\when{2025}}{Student Volunteer, \textbf{ACM TEI 2025}, Bordeaux, France}
+\row{\when{2024}}{Student Volunteer, \textbf{ACM DIS 2024}, Copenhagen, Denmark}
+\row{\when{2023}}{Student Volunteer, \textbf{ACM CHI 2023}, Hamburg, Germany}
+\row{\when{2022 – 2024}}{Departmental service, University of Copenhagen: helped organise HCC Day and the open house (2022, 2023),
+CHI Day and the pre-CHI demo day (2024), and Culture Night (2023).}
+\row{\when{2018}}{Organiser, T-HACK 2018, the official hackathon of the IEEE student branch at ADGITM (formerly NIEC)}
+
+% ---------- Training ----------
+\section{Research Training}
+\row{\when{2026}}{PhD courses: \textit{Conducting a Literature Review}, Copenhagen Business School \textperiodcentered{}
+\textit{Experiments in Research-Through-Design: Framing, Making, Learning}, Royal Danish Academy}
+\row{\when{2024}}{Digital Fabrication Summer School at ACM SCF 2024, Copenhagen, Denmark}
+
+% ---------- Employment ----------
+\section{Earlier Employment}
+\row{\when{Apr – Jul 2022}}{\textbf{Software Development Engineer, Firmware}, \lnk{https://parkplus.io/}{Park+}, Gurugram, India\newline
+Developed hardware solutions for tag-based smart parking across India.}
+\row{\when{Dec 2020 –}\newline\when{Apr 2022}}{\textbf{Research Associate}, \lnk{https://weave.iiitd.edu.in/}{Weave Lab}, Indraprastha Institute of Information Technology, Delhi, India\newline
+Tangible-interaction research with Dr.\ Aman Parnami; this work grew into the Kawach project.}
+
+% ---------- References ----------
+\section{References}
+\row{\when{PhD advisor}}{\textbf{Daniel Ashbrook}, Associate Professor, DIKU, University of Copenhagen \hfill \href{mailto:dan@di.ku.dk}{\small\ttfamily dan@di.ku.dk}}
+\row{\when{Mentor}}{\textbf{Pernille Bjørn}, Professor, DIKU, University of Copenhagen \hfill \href{mailto:pernille.bjorn@di.ku.dk}{\small\ttfamily pernille.bjorn@di.ku.dk}}
+
+
+\end{document}

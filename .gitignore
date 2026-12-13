@@ -1,0 +1,7 @@
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.xdv
+*.synctex.gz
+.DS_Store

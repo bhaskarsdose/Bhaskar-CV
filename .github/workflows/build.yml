@@ -1,0 +1,27 @@
+name: Build CV
+
+# Every push compiles the LaTeX source, so a broken edit shows up at once.
+# The compiled PDF is kept with each run under "Artifacts".
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: wtfjoke/setup-tectonic@v4
+
+      - name: Compile
+        run: tectonic -X compile Bhaskar_Dutt_CV.tex
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Bhaskar_Dutt_CV
+          path: Bhaskar_Dutt_CV.pdf
