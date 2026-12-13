@@ -14,14 +14,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: wtfjoke/setup-tectonic@v4
 
       - name: Compile
         run: tectonic -X compile Bhaskar_Dutt_CV.tex
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Bhaskar_Dutt_CV
           path: Bhaskar_Dutt_CV.pdf
